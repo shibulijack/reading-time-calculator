@@ -20,7 +20,7 @@
   "dependencies": {
     "colors": "^1.4.0",
     "commander": "^5.1.0",
-    "parse-md": "^2.0.4",
+    "parse-md": "^3.0.3",
     "reading-time": "^1.2.0"
   }
 }
